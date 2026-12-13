@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="tr" data-type="place">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PİZZAGRAM — Nizip Taş Fırın · Antep Peynirli İmza Lezzet</title>
+  <meta name="description" content="Nizip'in taş fırınından Antep peynirli imza pizzalar, ekonomik menüler ve komisyonsuz doğrudan WhatsApp teslimat." />
+  <meta name="page-type" content="place" />
+  <meta name="site-kind" content="other" />
+  <meta name="page-kind" content="place" />
+  <meta name="theme-color" content="#FBF7F0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23C83E2B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='800' font-size='34' fill='%23FBF7F0'%3EP%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,600&family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <a class="skip-link" href="#menu">Menüye Atla</a>
+
+  <!-- Minimalist Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Pizzagram Ana Sayfa">
+        <span class="brand-mark">PİZZAGRAM</span>
+        <span class="brand-stamp">NİZİP · TAŞ FIRIN</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Menü">
+        <a href="#menu">Menü</a>
+        <a href="#ekonomik-menuler">Ekonomik Menüler</a>
+        <a href="#tas-firin">Taş Fırın</a>
+        <a href="#subeler">Şubeler</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="openQrBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="7" rx="1" />
+            <rect x="14" y="3" width="7" height="7" rx="1" />
+            <rect x="3" y="14" width="7" height="7" rx="1" />
+            <path d="M14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM18 18h3v3h-3z" />
+          </svg>
+          <span>Masa QR</span>
+        </button>
+
+        <button type="button" class="btn btn-primary btn-sm cart-pill" id="openCartBtn" aria-label="Sepeti Aç">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>Sepet</span>
+          <span class="cart-badge" id="headerCartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Editorial Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-enter>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Açık · Nizip Merkez · Sıcak Teslimat</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            Nizip'in Taş Fırınından, <em>Antep Peynirli</em> İmza Lezzet.
+          </h1>
+
+          <p class="hero-lead">
+            Aracı uygulama komisyonu olmadan, doğrudan şubemizden 25–35 dakikada kapınıza sıcak teslimat.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary btn-lg">Menüyü Keşfet</a>
+            <a href="tel:+905523000520" class="btn btn-outline btn-lg">+90 552 300 05 20</a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>Hamur</dt>
+              <dd>48 Saat Dinlenmiş</dd>
+            </div>
+            <div class="metric-item">
+              <dt>İmza</dt>
+              <dd>Taze Antep Peyniri</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Sipariş</dt>
+              <dd>Komisyonsuz WhatsApp</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media" data-enter>
+          <div class="hero-photo-frame">
+            <img
+              src="assets/images/hero-antep-pizza.jpg"
+              alt="Taş fırından çıkmış taze fesleğenli ve Antep peynirli Pizzagram imza pizza"
+              fetchpriority="high"
+              decoding="async"
+              width="1280"
+              height="720"
+            />
+          </div>
+          <div class="hero-float-stamp" aria-hidden="true">
+            <span class="stamp-mono">GÜNÜN İMZASI</span>
+            <span class="stamp-name">Antep Peynirli · 290 ₺</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu -->
+    <section class="menu-section" id="menu" aria-labelledby="menuHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">TAŞ FIRIN MENÜSÜ</p>
+            <h2 class="section-title" id="menuHeading">İster Şubeden Al, İster Masadan Tara</h2>
+          </div>
+
+          <!-- Global Size Switcher -->
+          <div class="size-bar" role="group" aria-label="Global Pizza Boyutu Seçimi">
+            <span class="size-bar-label">Pizza Boyutu:</span>
+            <div class="size-pills" id="globalSizePills">
+              <button type="button" class="size-pill" data-size="kucuk">Küçük <span>26 cm</span></button>
+              <button type="button" class="size-pill is-active" data-size="buyuk">Büyük <span>32 cm</span></button>
+              <button type="button" class="size-pill" data-size="jumbo">Jumbo <span>40 cm</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="category-bar" role="group" aria-label="Menü Kategorileri" id="categoryTabs">
+          <button type="button" class="cat-pill is-active" data-category="all" aria-pressed="true">Tümü</button>
+          <button type="button" class="cat-pill" data-category="imza" aria-pressed="false">İmza Pizzalar</button>
+          <button type="button" class="cat-pill" data-category="klasik" aria-pressed="false">Klasik Pizzalar</button>
+          <button type="button" class="cat-pill" data-category="ekonomik" aria-pressed="false">Ekonomik Menüler</button>
+          <button type="button" class="cat-pill" data-category="yan" aria-pressed="false">Atıştırmalık &amp; İçecek</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <!-- Featured Combo Anchor Band -->
+        <div class="combo-highlight" id="ekonomik-menuler">
+          <div class="combo-highlight-copy">
+            <span class="eyebrow eyebrow-basil">KOMİSYONSUZ AVANTAJ</span>
+            <h3>Kalabalık Sofralar İçin Jumbo &amp; 2'li Büyük Menüler</h3>
+            <p>Platform komisyonları yerine doğrudan Pizzagram kalitesi: ekstra çıtır patates, soğan halkası ve 1L içecek dahil sıcak servis.</p>
+            <button type="button" class="btn btn-basil" data-jump-category="ekonomik">Ekonomik Menüleri Gör</button>
+          </div>
+          <div class="combo-highlight-media">
+            <img
+              src="assets/images/combo-jumbo.jpg"
+              alt="İki taş fırın pizza, çıtır patates kızartması ve soğan halkasından oluşan aile menüsü"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Craft & Story Band -->
+    <section class="craft-band" id="tas-firin" aria-labelledby="craftHeading">
+      <div class="container craft-grid">
+        <div class="craft-media">
+          <img
+            src="assets/images/oven-craft.jpg"
+            alt="Taş fırın ustasının el açması hamuru kürekle odun ateşli fırına sürmesi"
+            loading="lazy"
+            decoding="async"
+            width="900"
+            height="675"
+          />
+        </div>
+
+        <div class="craft-copy">
+          <p class="eyebrow eyebrow-warm">ZANAAT VE FIRIN</p>
+          <h2 class="craft-title" id="craftHeading">
+            Hamuru 48 Saat Dinlenen, Peyniri Antep'ten Gelen Taş Fırın.
+          </h2>
+          <p class="craft-lead">
+            Her sipariş verildiğinde sıfırdan elle açılan hamurumuz, yüksek ısılı taş tabanda kabarcıklı ve çıtır kenarlarıyla pişer.
+          </p>
+
+          <ul class="craft-list">
+            <li>
+              <span class="craft-num">01</span>
+              <div>
+                <strong>48 Saat Soğuk Fermantasyon</strong>
+                <p>Hafif, kolay sindirilen ve dışı çıtır, içi yumuşak hamur dokusu.</p>
+              </div>
+            </li>
+            <li>
+              <span class="craft-num">02</span>
+              <div>
+                <strong>Yerel Antep Peyniri &amp; Taze Malzeme</strong>
+                <p>Gaziantep mutfağının eriyen peynir karakteri ile İtalyan fırın tekniği bir arada.</p>
+              </div>
+            </li>
+            <li>
+              <span class="craft-num">03</span>
+              <div>
+                <strong>Komisyonsuz Doğrudan Şubeden Teslimat</strong>
+                <p>Aracı uygulama beklemeden doğrudan mutfağımıza düşen hızlı WhatsApp siparişi.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Branches & Direct Contact -->
+    <section class="branches-section" id="subeler" aria-labelledby="branchesHeading">
+      <div class="container">
+        <div class="section-head branches-head">
+          <div>
+            <p class="eyebrow">ŞUBELERİMİZ</p>
+            <h2 class="section-title" id="branchesHeading">Nizip ve Gaziantep'te Sıcacık Hizmet</h2>
+          </div>
+          <p class="branches-note">Haftanın her günü <strong>11:00 – 23:30</strong> arası sıcak fırın ve paket servisi.</p>
+        </div>
+
+        <div class="branches-grid">
+          <article class="branch-card is-primary">
+            <div class="branch-top">
+              <span class="branch-tag">MERKEZ ŞUBE · NİZİP</span>
+              <span class="branch-hours">11:00 – 23:30</span>
+            </div>
+            <h3>Pizzagram Nizip Şubesi</h3>
+            <p class="branch-address">Fatih Sultan Mah., Ulus Cad. No: 7/A, Nizip / Gaziantep</p>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+905523000520">Hemen Ara · 0552 300 05 20</a>
+              <a
+                class="btn btn-outline btn-sm"
+                href="https://wa.me/905523000520?text=Merhaba%20Pizzagram%20Nizip%2C%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+              >WhatsApp</a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="https://www.google.com/maps/search/?api=1&query=Fatih+Sultan+Mahallesi+Ulus+Caddesi+7A+Nizip+Gaziantep"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Haritada Aç ↗</a>
+            </div>
+          </article>
+
+          <article class="branch-card">
+            <div class="branch-top">
+              <span class="branch-tag">GAZİANTEP ŞUBE</span>
+              <span class="branch-hours">11:00 – 23:30</span>
+            </div>
+            <h3>Pizzagram Şahinbey Şubesi</h3>
+            <p class="branch-address">Yavuz Sultan Selim Cad. No: 235/C, Şahinbey / Gaziantep</p>
+            <div class="branch-actions">
+              <a class="btn btn-primary btn-sm" href="tel:+905523000520">Hemen Ara · 0552 300 05 20</a>
+              <a
+                class="btn btn-outline btn-sm"
+                href="https://wa.me/905523000520?text=Merhaba%20Pizzagram%20%C5%9Eahinbey%2C%20sipari%C5%9F%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+              >WhatsApp</a>
+              <a
+                class="btn btn-ghost btn-sm"
+                href="https://www.google.com/maps/search/?api=1&query=Yavuz+Sultan+Selim+Caddesi+235C+Sahinbey+Gaziantep"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Haritada Aç ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="channels-block" aria-labelledby="channelsHeading">
+          <div class="channels-head">
+            <div>
+              <p class="eyebrow">ONLİNE SİPARİŞ KANALLARI</p>
+              <h3 id="channelsHeading">İster Komisyonsuz Doğrudan, İster Uygulamadan</h3>
+            </div>
+            <p class="channels-sub">Nizip Merkez şubemizin aktif tüm sipariş kanalları</p>
+          </div>
+
+          <div class="channels-grid">
+            <a
+              class="channel-card is-recommended"
+              href="https://wa.me/905523000520?text=Merhaba%20Pizzagram%20Nizip%2C%20komisyonsuz%20do%C4%9Frudan%20sipari%C5%9F%20vermek%20istiyorum."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="channel-top">
+                <span class="channel-dot" style="--dot-color: #2E5339;" aria-hidden="true"></span>
+                <span class="channel-badge is-basil">KOMİSYONSUZ · ÖNERİLEN</span>
+              </div>
+              <h4>WhatsApp Direkt Sipariş</h4>
+              <p>Aracı komisyonu olmadan şube fiyatıyla doğrudan mutfağa ulaşın.</p>
+              <span class="channel-cta">WhatsApp'tan Yaz ↗</span>
+            </a>
+
+            <a
+              class="channel-card"
+              href="https://www.yemeksepeti.com/restaurant/hikq/pizzagram-nizip"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="channel-top">
+                <span class="channel-dot" style="--dot-color: #FA0050;" aria-hidden="true"></span>
+                <span class="channel-badge">ONLİNE PLATFORM</span>
+              </div>
+              <h4>Yemeksepeti</h4>
+              <p>Pizzagram Nizip resmi Yemeksepeti mağazasından menü ve puanlar.</p>
+              <span class="channel-cta">Yemeksepeti'nde Aç ↗</span>
+            </a>
+
+            <a
+              class="channel-card"
+              href="https://www.migros.com.tr/yemek/pizzagram-nizip-fatih-sultan-mah-st-1c5b2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="channel-top">
+                <span class="channel-dot" style="--dot-color: #FF7F00;" aria-hidden="true"></span>
+                <span class="channel-badge">ONLİNE PLATFORM</span>
+              </div>
+              <h4>Migros Yemek</h4>
+              <p>Pizzagram Nizip resmi Migros Yemek sayfasından hızlı sipariş.</p>
+              <span class="channel-cta">Migros Yemek'te Aç ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-mark">PİZZAGRAM</span>
+        <p class="footer-sub">Nizip Taş Fırın · Antep Peynirli İmza Pizzalar · Komisyonsuz Doğrudan Sipariş</p>
+      </div>
+      <div class="footer-meta">
+        <span>Fatih Sultan Mah., Ulus Cad. No: 7/A, Nizip</span>
+        <a href="tel:+905523000520">+90 552 300 05 20</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Cart Bar -->
+  <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <div class="mobile-cart-info">
+      <span class="mobile-cart-count" id="mobileCartCount">0 ürün</span>
+      <strong class="mobile-cart-total" id="mobileCartTotal">0 ₺</strong>
+    </div>
+    <button type="button" class="btn btn-primary btn-sm" id="mobileOpenCartBtn">Siparişi Tamamla</button>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Commission-Free WhatsApp Cart Dialog -->
+  <dialog class="drawer-dialog" id="cartDialog" closedby="any" aria-labelledby="cartDialogTitle">
+    <div class="drawer-shell">
+      <header class="drawer-head">
+        <div>
+          <span class="eyebrow">KOMİSYONSUZ SİPARİŞ</span>
+          <h2 id="cartDialogTitle">Sepetiniz</h2>
+        </div>
+        <button type="button" class="icon-close" data-close-dialog="cartDialog" aria-label="Sepeti Kapat">✕</button>
+      </header>
+
+      <div class="drawer-body">
+        <div class="cart-items" id="cartItemsContainer"></div>
+
+        <form class="checkout-form" id="checkoutForm">
+          <div class="form-row">
+            <label for="customerName">Ad Soyad</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Örn. Ahmet Yılmaz" required />
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-row">
+              <label for="neighborhood">Nizip Mahallesi</label>
+              <select id="neighborhood" name="neighborhood">
+                <option value="Fatih Sultan">Fatih Sultan Mah.</option>
+                <option value="Mevlana">Mevlana Mah.</option>
+                <option value="Mimar Sinan">Mimar Sinan Mah.</option>
+                <option value="Eyüp Sultan">Eyüp Sultan Mah.</option>
+                <option value="Cumhuriyet">Cumhuriyet Mah.</option>
+                <option value="İstasyon">İstasyon Mah.</option>
+                <option value="Şahinbey (Gaziantep)">Şahinbey (Gaziantep)</option>
+                <option value="Diğer">Diğer Mahalle</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="paymentMethod">Ödeme Şekli</label>
+              <select id="paymentMethod" name="paymentMethod">
+                <option value="Kapıda Nakit">Kapıda Nakit</option>
+                <option value="Kapıda Kredi Kartı">Kapıda Kredi Kartı</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="fullAddress">Açık Adres (Sokak / Bina / Daire)</label>
+            <textarea id="fullAddress" name="fullAddress" rows="2" placeholder="Örn. Ulus Cad. No: 14 Kat: 3 Daire: 6" required></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="orderNote">Sipariş Notu (İsteğe Bağlı)</label>
+            <input type="text" id="orderNote" name="orderNote" placeholder="Örn. Zile basmayın, bol acı sos" />
+          </div>
+        </form>
+      </div>
+
+      <footer class="drawer-foot">
+        <div class="total-line">
+          <span>Toplam Tutar</span>
+          <strong id="cartTotalAmount">0 ₺</strong>
+        </div>
+        <button type="submit" form="checkoutForm" class="btn btn-basil btn-lg btn-block" id="sendWhatsappBtn">
+          WhatsApp ile Sipariş Gönder
+        </button>
+        <p class="checkout-hint">Sipariş özeti doğrudan <strong>+90 552 300 05 20</strong> şube hattına iletilir.</p>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- Masa QR Menü Modal -->
+  <dialog class="modal-dialog" id="qrDialog" closedby="any" aria-labelledby="qrDialogTitle">
+    <div class="qr-card-shell">
+      <header class="qr-dialog-head">
+        <span class="eyebrow">MASA QR MENÜ KARTI</span>
+        <button type="button" class="icon-close" data-close-dialog="qrDialog" aria-label="QR Penceresini Kapat">✕</button>
+      </header>
+
+      <div class="table-tent-print" id="tableTentCard">
+        <div class="tent-brand">PİZZAGRAM</div>
+        <div class="tent-sub">NİZİP · TAŞ FIRIN PİZZA</div>
+        <div class="qr-box" id="qrCodeCanvasWrap" aria-label="Masa QR Kodu"></div>
+        <h3 id="qrDialogTitle">Masadan Hızlı Dijital Menü</h3>
+        <p class="tent-desc">Kamerayı okutun, taş fırın pizzalarımızı inceleyin veya komisyonsuz sipariş verin.</p>
+        <div class="tent-footer">
+          <span>Fatih Sultan Mah. Ulus Cad. 7/A</span>
+          <span>0552 300 05 20</span>
+        </div>
+      </div>
+
+      <div class="qr-actions">
+        <button type="button" class="btn btn-primary" id="printQrBtn">Masa Kartını Yazdır</button>
+        <button type="button" class="btn btn-outline" id="copyMenuLinkBtn">Menü Linkini Kopyala</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
